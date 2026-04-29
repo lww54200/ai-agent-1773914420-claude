@@ -1,0 +1,6 @@
+{
+  "name": "ai-agent-1773914420-claude",
+  "version": "0.1.0",
+  "description": "AI Agent Autonomous Task Delegation CLI in Go",
+  "private": true
+}
