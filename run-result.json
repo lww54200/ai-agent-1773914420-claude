@@ -2,7 +2,7 @@
   "repo": "ai-agent-1773914420-claude",
   "title": "AI Agent Autonomous Task Delegation CLI in Go",
   "type": "tooling",
-  "generated_at": "2026-05-01T01:28:28.299Z",
+  "generated_at": "1970-01-01T00:00:00.000Z",
   "status": "ready_for_review",
   "safety": {
     "noSecrets": true,
